@@ -1,3 +1,5 @@
 title: Bananarine | Server of Dreams
 theme: jekyll-theme-midnight
 description: Gather of both dreams and memories of a server of old back from late 2011!
+source: ./src
+url: "https://bananarine.net"
